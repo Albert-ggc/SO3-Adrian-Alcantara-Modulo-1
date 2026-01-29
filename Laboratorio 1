@@ -1,0 +1,80 @@
+============================================================================
+Comandos utilizados practica 1 instalación de kali Linux en maquina virtual:
+============================================================================
+N/A
+==================================================================
+Comandos utilizados practica 2 configuración de parámetros de red:
+==================================================================
+sudo su
+
+ip a (ver info de la red)
+
+ip addr (ver infor de la red)
+
+ip addr show <nombre de la interfaz> (ver info de la red de una interfaz especifica)
+
+ip route (ver info del gateway)
+
+cat /etc/resolv.conf (ver info del dns)
+
+ip addr add <dirección ip> dev <nombre de la interfaz> (cambiar ip de una interfaz)
+
+ip link set <interfaz> up (activar interfaz tras cambios)
+
+ip route add default via <dirección ip> (para cambiar gateway)
+
+nmcli connection show (ver info de la red)
+
+nmcli connection modify <"nombre de la conexión"> \ (para iniciar la configuración de la interfaz y continuar los comandos en la linea inferior)
+ipv4.method manual \ (para configurar la dirección ip de manera manual y continuar los comandos en la linea inferior)
+ipv4.addresses <dirección ip/24> \ (para configurar la dirección ip de la interfaz y continuar los comandos en la linea inferior)
+ipv4.gateway <dirección ip del router> \ (para configurar el gateway y continuar los comandos en la linea inferior)
+ipv4.dns <"dirección dns" "dirección dns sec"> (para configurar la dirección dns de la red y completar los comandos anteriores)
+
+nmcli connection up <"nombre de la interfaz"> (para aplicar cambios y activar)
+
+ping google.com (hacer ping a la ip de google para verificar conexión)
+
+=============================================================
+Comandos utilizados practica 3 Gestion de usuarios y grupos:
+=============================================================
+sudo su
+
+cat /etc/passwd (para visualizar usuarios del sistema)
+
+cat /etc/group (para visualizar grupos del sistema)
+
+groups <nombre del usuario> (para visualizar los grupos a los que pertenece un usuario)
+
+adduser <nombre para el nuevo usuario> (para crear un nuevo usuario)
+
+usermod -aG sudo <usuario> (para agregar el usuario al grupo sudo)
+
+groups <usuario> (para verificar los grupos a los que pertenece un usuario)
+
+groupadd <nombre del grupo> (para crear un nuevo grupo)
+
+userdel -r <usuario> (para eliminar usuario)
+
+groupdel <nombre del grupo> (para eliminar grupo)
+===============================================================
+Comandos utilizados practica 4 Gestion de permisos de archivos:
+===============================================================
+cd Desktop (para ir al escritorio)
+
+mkdir <nombre de la carpeta> (para crear una carpeta)
+
+touch <nombre del archivo> (para crear un archivo de texto)
+
+vi <nombre del archivo .txt> (para editar el archivo utilizando vi)
+         - tecla i para entrar en el modo insert de vi
+         - tecla esc para salir al modo de comandos de vi
+         - :wq! para guardar los cambios en el archivo
+
+ls -l (para ver los archivos y carpetas del directorio actual, y verificar los permisos de cada uno)
+
+chmod ### <nombre del archivo o carpeta> (para configurar permisos del usuario, grupo y otros)
+
+cp <origen> <destino> (para copiar archivos y enviarlos a otro lugar>
+
+rm -r <carpeta> (para eliminar carpetas)
